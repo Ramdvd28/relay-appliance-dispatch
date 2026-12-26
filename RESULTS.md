@@ -1,6 +1,6 @@
 # Evaluation | 26 December 2026
 
-**18 passed in 20.20 seconds.** [Local pytest output](tests.log.txt). Windows, Python 3.11, native PostgreSQL 18 and MongoDB 8.0.12. FastAPI TestClient invoked the real graph and both stores. Extraction was deterministic for this suite. Docker and hosted CI were not run here.
+**28 passed in 42.82 seconds.** [Local pytest output](tests.log.txt) · [Clean archive verification](REPRODUCIBILITY.md). Windows, Python 3.11, native PostgreSQL 18 and MongoDB 8.0.12. FastAPI TestClient invoked the real graph and both stores. Extraction was deterministic for this suite. Docker and hosted CI were not run here.
 
 Every row below was tested on a fresh seed for visit 1. The tests compared the saved SQL request and Mongo document with the event, checked delivery, route, reason and contact suppression, then compared the entire assignment list before and after. All ten reservations remained in place. Review holds are excluded from dispatch clearance.
 
@@ -17,9 +17,11 @@ Every row below was tested on a fresh seed for visit 1. The tests compared the s
 
 Other checks covered four concurrent copies of a cancellation, changed-payload replay, stale writes, authorized standby selection, three moves racing for two slots, Hindi follow-up, a supported fee, two combined danger/suppression cases, provider failure, outbox recovery, rollover and JSONL validation. The race yielded two moves and one conflict, with 12 distinct technician/window pairs after refill.
 
+Additional checks covered English and Hindi cancellation contradictions, four unsupported mixed FAQ queries, three hazard denial cases and a provider timeout on a supported FAQ. Both the original slot and standby queue were retained on contradictory key 2 input. A separate rollover test verified stale writes were blocked and audited.
+
 ## Private live evidence
 
-These LangSmith run statuses were read back via the API. Private URLs are kept outside this repository. To verify independently, configure a dedicated account as described in README.md and run python -X utf8 trace_demo.py --private. Inspect the printed runs in your workspace. The replay script uses a dedicated synthetic schema. Confirmed runs below used the graph service directly. The integration suite separately covers the HTTP boundary.
+These traces predate the additional safeguards documented above. These LangSmith run statuses were read back via the API. Private URLs are kept outside this repository. To verify independently, configure a dedicated account as described in README.md and run python -X utf8 trace_demo.py --private. Inspect the printed runs in your workspace. The replay script uses a dedicated synthetic schema. Confirmed runs below used the graph service directly. The integration suite separately covers the HTTP boundary.
 
 * **Successful English confirmation** — Gemini 3.1 Flash-Lite extracted “microwave will not turn on”, Lotus Park and 11 from complete sentences.
 * **Successful Hindi confirmation** — “डिशवॉशर से पानी लीक हो रहा है”, “शिव मंदिर के पास”, 11. Both confirmed their original windows.

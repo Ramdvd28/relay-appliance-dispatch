@@ -1,7 +1,7 @@
 ============================= test session starts =============================
 cachedir: .pytest_cache
 plugins: anyio-4.16.0, langsmith-0.18.3
-collecting ... collected 18 items
+collecting ... collected 28 items
 
 test_flow.py::test_eight[7--Invalid key-Invalid key] Invalid key Invalid key. Press 1, 2 or 3 to retry.
 PASSED
@@ -23,11 +23,21 @@ test_flow.py::test_cancel_retry PASSED
 test_flow.py::test_race PASSED
 test_flow.py::test_hindi PASSED
 test_flow.py::test_known PASSED
+test_flow.py::test_faq_provider_unavailable PASSED
 test_flow.py::test_mixed[Burning smell, stop calling] PASSED
 test_flow.py::test_mixed[\u091c\u0932\u0928\u0947 \u0915\u0940 \u0917\u0902\u0927 \u0939\u0948, \u092b\u094b\u0928 \u092e\u0924 \u0915\u0930\u0928\u093e] PASSED
 test_flow.py::test_failure PASSED
 test_flow.py::test_recovery PASSED
 test_flow.py::test_rollover PASSED
+test_flow.py::test_cancel_contradiction[Actually please keep my booking] PASSED
+test_flow.py::test_cancel_contradiction[\u092c\u0941\u0915\u093f\u0902\u0917 \u0930\u0926\u094d\u0926 \u092e\u0924 \u0915\u0930\u094b] PASSED
+test_flow.py::test_partial_faq[What is the inspection fee and how much is the repair?] PASSED
+test_flow.py::test_partial_faq[Inspection fee? Also, is it under warranty?] PASSED
+test_flow.py::test_partial_faq[Does the warranty cover the inspection fee?] PASSED
+test_flow.py::test_partial_faq[\u091c\u093e\u0902\u091a \u0936\u0941\u0932\u094d\u0915 \u0915\u093f\u0924\u0928\u093e \u0939\u0948 \u0914\u0930 \u0935\u093e\u0930\u0902\u091f\u0940 \u0939\u0948?] PASSED
+test_flow.py::test_hazard_denial[No burning smell.-Review] PASSED
+test_flow.py::test_hazard_denial[\u091c\u0932\u0928\u0947 \u0915\u0940 \u0917\u0902\u0927 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964-Review] PASSED
+test_flow.py::test_hazard_denial[No burning smell but I can see sparks-Urgent] PASSED
 test_flow.py::test_training_examples PASSED
 
-============================= 18 passed in 20.20s =============================
+============================= 28 passed in 42.82s =============================
