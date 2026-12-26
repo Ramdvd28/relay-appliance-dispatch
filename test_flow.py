@@ -119,6 +119,17 @@ def test_known():
     assert r["citation"] == "P1" and "299" in r["answer"]
 
 
+def test_faq_provider_unavailable(monkeypatch):
+    def unavailable():
+        raise TimeoutError
+
+    monkeypatch.setattr(agents, "MODEL", "unavailable")
+    monkeypatch.setattr(agents, "provider", unavailable)
+    r = send(event("1", "What is the inspection fee?"))
+    assert r["source"] == "FAQ extract" and r["answer"] == agents.FAQ[0]["answer"]
+    assert send(event("1", "Inspection fee and warranty?", 2))["human"]
+
+
 @pytest.mark.parametrize(
     "text", ["Burning smell, stop calling", "जलने की गंध है, फोन मत करना"]
 )

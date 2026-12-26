@@ -180,11 +180,15 @@ def grounded(data):
             quote = chain.invoke(
                 {"context": doc["answer"], "question": data["question"]}
             )
-            if quote.answer.strip() != doc["answer"]:
-                return unknown
+            if quote.answer.strip() == doc["answer"]:
+                return dict(
+                    answer=quote.answer.strip(), citation=doc["id"], source=MODEL
+                )
         except Exception:
-            return unknown
-    return dict(answer=doc["answer"], citation=doc["id"])
+            pass
+    # A unique full-question match has a pre-approved literal response.
+    # Discard any changed generation, including price changes.
+    return dict(answer=doc["answer"], citation=doc["id"], source="FAQ extract")
 
 
 rag = {
