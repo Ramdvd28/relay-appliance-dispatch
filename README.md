@@ -65,10 +65,14 @@ python -X utf8 -m pytest -vs
 python -X utf8 evidence.py
 ```
 
-The first command runs real database integration tests with deterministic extraction. The second reads the demo tables, executes [schedule.sql](schedule.sql) and queries MongoDB. For optional browser checks run the server with a fresh seed, install Node 22 and Chrome, then run `npm install --no-save --package-lock=false playwright-core@1.66.1` and `node smoke.cjs`. The smoke test writes two synthetic responses and captures three PNGs. CI starts both Compose services for pytest.
+The first command runs real database integration tests with deterministic extraction. The second reads the demo tables, executes [schedule.sql](schedule.sql) and queries MongoDB. For optional browser checks run the server with a fresh seed, install Node 22 and Chrome, then run `npm install --no-save --package-lock=false playwright-core@1.66.1` and `node smoke.cjs`. The smoke test writes four synthetic responses and captures three PNGs. CI starts both Compose services for pytest.
 
 Interface references include [Jobber scheduling](https://www.getjobber.com/features/scheduling/), [dispatch](https://www.getjobber.com/features/service-dispatch-software/), [dashboard](https://www.getjobber.com/features/dashboard/) and [Linear triage](https://linear.app/changelog/2021-06-29-linear-release-and-issue-triage). Relay uses original HTML, CSS, SVG and JavaScript with no frontend build step.
 
 ### Conservative input handling
 
 Key 2 with an empty reply cancels. Any accompanying text holds the slot for human verification, with explicit danger or opt-out taking priority. A standalone “No burning smell” goes to clarification. Longer statements containing danger words may still trigger urgent review. This deliberately favors caution and can produce false positives. Offline retrieval recognizes a small set of complete English and Hindi fee and hours questions. Unsupported clauses, warranty requests and mixed questions cause refusal even if a phrase matches. No general semantic search is implied.
+
+### Schedule workspace
+
+The schedule uses a separate color for each technician and a dark fill for the selected visit. Select a visit to see the call simulator. On smaller screens use Back or Escape to return. Press / or select the search icon to find a visit. Waiting list and Human review have their own filters. The 13:00–14:00 gap is shown as a break. Visual references included [Pinterest calendar layouts](https://in.pinterest.com/search/pins/?q=calendar%20schedule%20dashboard%20ui). The street scene and icons are original SVGs. DM Sans is bundled with its [license](web/DM-Sans-LICENSE.txt).

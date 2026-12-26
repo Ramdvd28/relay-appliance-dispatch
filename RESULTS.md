@@ -35,3 +35,5 @@ Initial model discovery listed Gemini 2.5 Flash but generation returned 404. Ext
 Headless Chrome ran the local app with Gemini 3.1 Flash-Lite enabled. The test selected another technician at phone width, persisted an invalid key, checked a cited fee and verified four standby rows. It checked page overflow at three widths. The synthetic demo was reset after this run.
 
 [Desktop](screenshots/board-1440.png) · [Laptop](screenshots/board-1280.png) · [Phone](screenshots/board-390.png)
+
+The updated calendar UI passed the extended smoke script on an isolated local server with offline extraction. It checked mobile drill-down and return, area search, waiting list size, an invalid key, P1, contradictory cancellation, mixed FAQ refusal and two resulting review entries. The linked screenshots show this revision.

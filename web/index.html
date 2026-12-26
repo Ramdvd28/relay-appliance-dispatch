@@ -1,10 +1,56 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dispatch · Relay</title><link rel="stylesheet" href="/style.css"><script defer src="/main.js"></script></head>
-<body><header><div class="bar"><strong><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#08665e"/><path d="M7 12h12l-4-4m8 10H11l4 4" stroke="white" stroke-width="2.4" stroke-linejoin="round" fill="none"/></svg>Relay</strong><span class="division">Field service</span><span class="grow"></span><span id="mode">Simulation</span><button id="refresh" aria-label="Refresh schedule">↻</button></div></header>
-<div id="note" role="status">Loading dispatch board…</div>
-<main hidden><section><div class="row title"><div><small id="date"></small><h1>Dispatch board</h1></div><span class="grow"></span><span id="capacity"></span></div>
-<select id="crew" aria-label="Technician"></select>
-<div id="scroll"><div id="grid"></div></div>
-<nav aria-label="Queues"></nav><div id="queue"></div></section>
-<aside id="panel" tabindex="-1"></aside></main></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Relay · Bengaluru dispatch</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <strong
+          ><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+            <path
+              fill="#ddfc80"
+              d="M1 19 19 1h10L11 19H1Zm8 5L31 2l6 6-22 22zm9 9 13-13h9L23 38z"
+            /></svg
+          >Relay</strong
+        >
+        <nav aria-label="Dispatch"></nav>
+        <div class="grow"></div>
+        <button id="find" aria-label="Search visits"></button
+        ><button id="refresh" aria-label="Refresh schedule"></button>
+        <span id="mode"></span>
+      </div>
+    </header>
+    <div id="note" role="status">Loading dispatch board…</div>
+    <main hidden>
+      <section>
+        <div class="title row">
+          <div>
+            <div id="date"></div>
+            <h1></h1>
+          </div>
+          <div class="grow"></div>
+          <div id="capacity"></div>
+        </div>
+        <div id="calendar">
+          <select id="crew" aria-label="Technician"></select>
+          <div id="grid"></div>
+        </div>
+        <div id="list" hidden>
+          <input
+            type="search"
+            id="search"
+            placeholder="Search by customer, area or appliance"
+            aria-label="Filter visits"
+          />
+          <div id="queue"></div>
+        </div>
+      </section>
+      <aside id="panel" tabindex="-1"></aside>
+    </main>
+  </body>
+</html>
