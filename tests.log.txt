@@ -1,0 +1,33 @@
+============================= test session starts =============================
+cachedir: .pytest_cache
+plugins: anyio-4.16.0, langsmith-0.18.3
+collecting ... collected 18 items
+
+test_flow.py::test_eight[7--Invalid key-Invalid key] Invalid key Invalid key. Press 1, 2 or 3 to retry.
+PASSED
+test_flow.py::test_eight[none--No answer-No answer] No answer No answer. Keep the original reservation.
+PASSED
+test_flow.py::test_eight[1-Actually I will not be home-Review-unavailable] Review Customer unavailable despite selection. Check before dispatch.
+PASSED
+test_flow.py::test_eight[3-come sometime after lunch maybe-Review-Unclear] Review Unclear details or time. Verify the requested window.
+PASSED
+test_flow.py::test_eight[3-Fridge leaks, Metro gate, 11:00-Conflict-full] Conflict 11:00 is full. Original window held.
+PASSED
+test_flow.py::test_eight[1-burning smell-Urgent-Stop using] Urgent Stop using the appliance and seek professional assistance.
+PASSED
+test_flow.py::test_eight[1-How much does repair cost?-Review-No supported] Review No supported FAQ answer. Human quote required.
+PASSED
+test_flow.py::test_eight[1-Do not call me again-Opted out-suppressed] Opted out Future calls suppressed. Review the existing visit.
+PASSED
+test_flow.py::test_cancel_retry PASSED
+test_flow.py::test_race PASSED
+test_flow.py::test_hindi PASSED
+test_flow.py::test_known PASSED
+test_flow.py::test_mixed[Burning smell, stop calling] PASSED
+test_flow.py::test_mixed[\u091c\u0932\u0928\u0947 \u0915\u0940 \u0917\u0902\u0927 \u0939\u0948, \u092b\u094b\u0928 \u092e\u0924 \u0915\u0930\u0928\u093e] PASSED
+test_flow.py::test_failure PASSED
+test_flow.py::test_recovery PASSED
+test_flow.py::test_rollover PASSED
+test_flow.py::test_training_examples PASSED
+
+============================= 18 passed in 20.20s =============================

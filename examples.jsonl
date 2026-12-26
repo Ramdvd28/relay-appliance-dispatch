@@ -1,0 +1,10 @@
+{"reply":"Washer leaks, Metro gate, 09:00","details":{"problem":"Washer leaks","landmark":"Metro gate","slot":9,"intent":"normal"}}
+{"reply":"Fridge is warm, Lake Park, 2 pm","details":{"problem":"Fridge is warm","landmark":"Lake Park","slot":14,"intent":"normal"}}
+{"reply":"पानी लीक, मंदिर के पास, सुबह 9 बजे","details":{"problem":"पानी लीक","landmark":"मंदिर के पास","slot":9,"intent":"normal"}}
+{"reply":"एसी बंद है, बस स्टैंड, दोपहर 2 बजे","details":{"problem":"एसी बंद है","landmark":"बस स्टैंड","slot":14,"intent":"normal"}}
+{"reply":"The washer rattles. Near West School. Come at 4 pm.","details":{"problem":"The washer rattles","landmark":"Near West School","slot":16,"intent":"normal"}}
+{"reply":"घर पर नहीं रहूँगा","details":{"problem":null,"landmark":null,"slot":null,"intent":"unavailable"}}
+{"reply":"Come sometime after lunch maybe","details":{"problem":null,"landmark":null,"slot":null,"intent":"unclear"}}
+{"reply":"जलने की गंध आ रही है","details":{"problem":null,"landmark":null,"slot":null,"intent":"urgent"}}
+{"reply":"How much does repair cost?","details":{"problem":null,"landmark":null,"slot":null,"intent":"question"}}
+{"reply":"दोबारा फोन मत करना","details":{"problem":null,"landmark":null,"slot":null,"intent":"opt_out"}}

@@ -1,0 +1,5 @@
+[
+ {"id":"P1","match":"inspection|inspection fee|जाँच शुल्क|जांच शुल्क","answer":"The inspection fee is ₹299. Parts and repairs are extra."},
+ {"id":"P2","match":"filter cleaning|फिल्टर सफाई","answer":"Filter cleaning costs ₹450, excluding parts."},
+ {"id":"F1","match":"service hours|opening hours|काम का समय","answer":"Service windows start at 09:00, 11:00, 14:00 and 16:00 IST."}
+]

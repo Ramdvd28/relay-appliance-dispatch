@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dispatch · Relay</title><link rel="stylesheet" href="/style.css"><script defer src="/main.js"></script></head>
+<body><header><div class="bar"><strong><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#08665e"/><path d="M7 12h12l-4-4m8 10H11l4 4" stroke="white" stroke-width="2.4" stroke-linejoin="round" fill="none"/></svg>Relay</strong><span class="division">Field service</span><span class="grow"></span><span id="mode">Simulation</span><button id="refresh" aria-label="Refresh schedule">↻</button></div></header>
+<div id="note" role="status">Loading dispatch board…</div>
+<main hidden><section><div class="row title"><div><small id="date"></small><h1>Dispatch board</h1></div><span class="grow"></span><span id="capacity"></span></div>
+<select id="crew" aria-label="Technician"></select>
+<div id="scroll"><div id="grid"></div></div>
+<nav aria-label="Queues"></nav><div id="queue"></div></section>
+<aside id="panel" tabindex="-1"></aside></main></body></html>

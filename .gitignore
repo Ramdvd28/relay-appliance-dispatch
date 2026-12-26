@@ -1,0 +1,10 @@
+.env*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+.ruff_cache/
+node_modules/
+board-*.png
+!screenshots/board-*.png
