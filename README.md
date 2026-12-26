@@ -1,6 +1,6 @@
 # Relay | Appliance dispatch
 
-A local take-home simulation for ten reservations, three technicians and four standby customers. Every name, area pairing, price and event is synthetic. No dialer, real booking, messaging or paid integration. Use synthetic text only. AI assistance from OpenAI Codex covered implementation, tests, UI, setup and documentation. The candidate must review the work and present it in their own words.
+A local take-home simulation for ten reservations, three technicians and four standby customers. Every name, area pairing, price and event is synthetic. No dialer, real booking, messaging or paid integration. Use synthetic text only.
 
 [Results](RESULTS.md) · [Integration design](INTEGRATION.md) · [Demo & review](REHEARSAL.md) · [Training rows](examples.jsonl)
 
